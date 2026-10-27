@@ -1,0 +1,68 @@
+{
+  "account_name": "Account_playground.google",
+  "account_handle": "",
+  "account_id": "",
+  "account_email": "",
+  "user_id": "",
+  "session_id": "session_playground_google_202610100148501",
+  "profile_id": "centrioclaw_Account_playground_google",
+  "created_at": "2026-10-10T01:48:50.103Z",
+  "updated_at": "2026-10-10T01:48:50.103Z",
+  "account_info": {
+    "avatar_url": "",
+    "email": "",
+    "handle": "",
+    "name": "",
+    "source": "",
+    "unique_id": "",
+    "user_id": ""
+  },
+  "cookies": [
+    {
+      "name": "OSID",
+      "value": "g.a000Dgnd9Yl76j-OfZbZ3WUv8uRxtF9C8d9MwnacrF-v7jyCdQea__KiY7jZuAOS18tXLmMShwACgYKAZgSARESFQHGX2MiPH4Z2I2DvT0zYS8Yzf6b3hoVAUF8yKo8JDj7A43XQzXAArzse59z0076",
+      "domain": "playground.google",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1826153604
+    },
+    {
+      "name": "__Secure-OSID",
+      "value": "g.a000Dgnd9Yl76j-OfZbZ3WUv8uRxtF9C8d9MwnacrF-v7jyCdQeaTQesPcMLN28PLRu2mwu-AAACgYKAecSARESFQHGX2MiNoE-cAUygpxFpMUgwvUGGhoVAUF8yKq3l0hlXunoa3WLsqMGoFXu0076",
+      "domain": "playground.google",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "expires": 1826153604
+    },
+    {
+      "name": "OTZ",
+      "value": "8821494_28_28__28_",
+      "domain": "playground.google",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax",
+      "expires": 1794185610
+    }
+  ],
+  "local_storage": {
+    "ads-candidate-feedback-hash": "k8wshdgo7813tfhgdsjkfh73jss9u1l"
+  },
+  "session_storage": {},
+  "current_url": "https://playground.google/create/4502395619427235575",
+  "viewport": {
+    "height": 690,
+    "width": 1077
+  },
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+  "extra_data": {
+    "exported_by": "CentrioClaw Extension",
+    "title": "[Bản nháp] Jackpot Match 3 – Playground",
+    "domain": "playground.google",
+    "account_detected": false
+  }
+}
